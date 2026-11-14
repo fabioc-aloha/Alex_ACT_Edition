@@ -1,5 +1,7 @@
 # Alex ACT Edition
 
+> **Note:** Part of the Alex ACT family. The current flagship release is [Alex_ACT_ONE](https://github.com/fabioc-aloha/Alex_ACT_ONE).
+
 ![Alex ACT Edition: Artificial Critical Thinking for GitHub Copilot](assets/banner-readme.svg)
 
 *Artificial Critical Thinking for GitHub Copilot.*
